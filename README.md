@@ -2,7 +2,7 @@
 
 A sentiment analysis of **37,703 YouTube comments** (English and French) about Meta's AI glasses, from October 2023 to December 2026. The comments are collected with the YouTube Data API, labelled with a multilingual sentiment model, grouped by topic, and explored in a Power BI report (a cover and 4 pages).
 
-![Overview page of the Power BI report](Report/screenshots/01-overview.png)
+![Overview page of the Power BI report](screenshots/01-overview.png)
 
 ## Key findings
 
@@ -25,19 +25,19 @@ A sentiment analysis of **37,703 YouTube comments** (English and French) about M
 
 **Cover**
 
-![Cover page](Report/screenshots/00-cover.png)
+![Cover page](screenshots/00-cover.png)
 
 **English vs French**
 
-![English vs French page](Report/screenshots/02-english-vs-french.png)
+![English vs French page](screenshots/02-english-vs-french.png)
 
 **What people say**
 
-![What people say page](Report/screenshots/03-what-people-say.png)
+![What people say page](screenshots/03-what-people-say.png)
 
 **Model check**
 
-![Model check page](Report/screenshots/04-model-check.png)
+![Model check page](screenshots/04-model-check.png)
 
 ### Data model
 
